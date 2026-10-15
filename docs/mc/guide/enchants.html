@@ -3,22 +3,49 @@
   <head>
     <meta charset="UTF-8">
     <script defer src="/main.js"></script>
-    <style>body{background-color:black;}</style>
     <title>Enchant Guide</title>
+    <style>
+      body{background-color:black;}
+      details,details > div,details[open]{
+        width: fit-content;
+        height: fit-content;
+        margin: 0px;
+        padding: 0px;
+        box-shadow: none;
+        border: none;
+      }
+      hover.mc{
+        color: #fff;
+        text-decoration: none;
+        border-bottom: none;
+      }
+      .note{
+        color: #fff;
+        text-decoration: none;
+        border-bottom: none;
+      }
+      hover.note > onhover{
+        color: #fff;
+      }
+      .mcslot{
+        color: #fff;
+        text-decoration: none;
+      }
+    </style>
   </head>
   <body>
-    <p>This guide is kinda broken since the CSS update. I might fix it one day.</p>
+    <p>This guide is kinda broken since the CSS update. I've tried to fix it but it's already beyond saving.</p>
     <center><div class="mcslot" style="height:fit-content;width:fit-content;display:inline-block;padding:10px;">
       <div style="display:flex;">
       <details open style="width:fit-content;"><summary class="mc shadow mcslot" style="height:auto;width:100%;">Armor</summary>
-        <div style="display:inline-flex;"><div><div class="mcslot">
+        <div style="display:inline-flex;"><div style="padding:0px;"><div class="mcslot">
           <hover class="mc"><img src="https://minecraft.wiki/images/Enchanted_Netherite_Helmet_%28item%29.gif" height="50"><onhover class="mc mchover" style="text-align:left">
               <span class="aqua shadow">Netherite Helmet</span><br>
               <span class="gray shadow">
                 Protection IV<br>
                 Respiration III<br>
                 Aqua Affinity<br>
-                Thorns III<br>
+                Thorns III&emsp;<span class="note">(optional)</span><br>
                 Unbreaking III<br>
                 Mending<br>
                 <br>When on Head:<br></span>
@@ -35,7 +62,7 @@
               <span class="aqua shadow">Netherite Chestplate</span><br>
               <span class="gray shadow">
                 Protection IV<br>
-                Thorns III<br>
+                Thorns III&emsp;<span class="note">(optional)</span><br>
                 Unbreaking III<br>
                 Mending<br>
                 <br>When on Chest:<br></span>
@@ -51,7 +78,7 @@
               <span class="gray shadow">
                 Protection IV<br>
                 Swift Sneak III<br>
-                Thorns III<br>
+                Thorns III&emsp;<span class="note">(optional)</span><br>
                 Unbreaking III<br>
                 Mending<br>
                 <br>When on Legs:<br></span>
@@ -66,11 +93,11 @@
           <hover class="mc"><img src="https://minecraft.wiki/images/Enchanted_Netherite_Boots_%28item%29.gif" height="50"><onhover class="mc mchover" style="text-align:left">
               <span class="aqua shadow">Netherite Boots</span><br>
               <span class="gray shadow">
-                Blast Protection IV&emsp;<span style="font-size:10px;color:white;">note: Useful for those specific moments.</span><br>
+                Blast Protection IV&emsp;<hover class="note">&#9432;<onhover class="mc mchover" style="font-size:10px;color:white;">Useful for those specific moments.</onhover></hover><br>
                 Feather Falling IV<br>
                 Soul Speed III<br>
                 Depth Strider III<br>
-                Thorns III<br>
+                Thorns III&emsp;<span class="note">(optional)</span><br>
                 Unbreaking III<br>
                 Mending<br>
                 <br>When on Feet:<br></span>
@@ -82,8 +109,8 @@
               </span><br><span class="gray shadow">When worn:</span><br>
               <span class="blue shadow">+0.6 Explosion Knockback Resistance<br></span>
             </onhover></hover>
-        </div><br></div><div><div class="mcslot" style="height:100%;width:10vw">
-        </div></div><div><div class="mcslot">
+        </div><br></div><div style="padding:0px;"><div class="mcslot" style="height:100%;width:10vw">
+        </div></div><div style="padding:0px;"><div class="mcslot">
           <hover class="mc"><img src="https://minecraft.wiki/images/Enchanted_Elytra_%28item%29.gif?" height="50"><onhover class="mc mchover" style="text-align:left">
             <span class="light_purple shadow">Elytra</span><br>
             <span class="gray shadow">
@@ -120,7 +147,7 @@
             <hover class="mc"><img src="https://minecraft.wiki/images/Enchanted_Netherite_Shovel.gif" width="50"><onhover class="mc mchover" style="text-align:left">
               <span class="aqua shadow">Netherite Shovel</span><br>
               <span class="gray shadow">
-                Fortune II&emsp;<span style="font-size:10px;color:white;">note: Fortune III will make gravel always drop flint and silk touch will make it always drop gravel blocks.</span><br>
+                Fortune II&emsp;<hover class="note">&#9432;<onhover class="mc mchover" style="font-size:10px;color:white;">Fortune III will make gravel always drop flint and silk touch will make it always drop gravel blocks.</onhover></hover><br>
                 Efficiency V<br>
                 Unbreaking III<br>
                 Mending<br>
@@ -134,7 +161,7 @@
               <span class="aqua shadow">Netherite Axe</span><br>
               <span class="gray shadow">
                 Sharpness V<br>
-                Silk Touch<br>
+                Fortune III<br>
                 Efficiency V<br>
                 Unbreaking III<br>
                 Mending<br>
@@ -224,6 +251,5 @@
               
             </div></details>
     </div></center>
-    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
   </body>
 </html>
