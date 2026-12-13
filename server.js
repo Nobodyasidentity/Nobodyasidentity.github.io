@@ -45,7 +45,8 @@ async function handleRequest(req,reply){
         const files=p?[p,path.join(p,"index.html"),...(path.extname(p)?[]:[p+".html"])]:["index.html"];
         for(const file of files){
             const full=path.resolve(docs,file);
-            if(!full.startsWith(docs))continue;
+            const rel=path.relative(docs,full);
+            if(rel===".."||rel.startsWith(`..${path.sep}`)||path.isAbsolute(rel))continue;
             try{
                 if((await fs.stat(full)).isFile()){
                     reply.type(mime.lookup(full)||"application/octet-stream");
